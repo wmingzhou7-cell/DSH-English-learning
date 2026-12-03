@@ -14947,6 +14947,10 @@ const TOPIC_RULES = [
           { en: 'Let us add a failing test first, then make it pass.', zh: '我们先加一个会失败的测试，再让它通过。' },
           { en: 'The bug only shows up under concurrent writes — a classic race window.', zh: '这个 bug 只在并发写入时出现，典型的竞态窗口。' },
           { en: 'The hotfix shipped, but we still owe the codebase a proper cleanup.', zh: '热修已经上线，但欠代码库一次正经清理。' },
+          { en: 'Can we reproduce it on demand, or does it only happen once a week?', zh: '我们能按需复现吗，还是它一周才出现一次？' },
+          { en: 'The fix is three lines; the review is where the time actually goes.', zh: '修复本身三行代码，时间其实都花在评审上。' },
+          { en: 'Roll it out behind a flag so we can turn it off without a deploy.', zh: '挂在开关后面灰度上线，出问题不用重新部署就能关掉。' },
+          { en: 'Reading the failing test first is faster than reading the whole module.', zh: '先读失败的测试，比通读整个模块快得多。' },
         ],
         keys: ['代码', '编程', '程序', '函数', '调试', '算法', '接口', '后端', '服务端', '数据库', 'sql', 'api', '脚本', '编译', '打包', '部署', 'deploy', 'compile', 'backend', 'server', 'cache', '缓存', '测试', '依赖', '性能', 'memory', '进程', '架构', '容器', 'docker', 'k8s', '微服务', 'bug', 'crash', 'refactor', 'stack trace', 'unit test', 'race condition'],
       },
@@ -14964,6 +14968,10 @@ const TOPIC_RULES = [
           { en: 'The modal traps focus — you cannot reach the close button by tabbing.', zh: '弹窗把焦点困住了，按 Tab 到不了关闭按钮。' },
           { en: 'We fetch on mount and cache by key, so switching tabs does not refetch.', zh: '我们在挂载时请求、按 key 缓存，切标签页不会重复请求。' },
           { en: 'Dark mode inverts the shadow, so the card looks hollow.', zh: '深色模式下阴影反转，卡片看起来是空的。' },
+          { en: 'The skeleton loader flashes because the data arrives in fifty milliseconds.', zh: '骨架屏会闪一下，因为数据五十毫秒就到了。' },
+          { en: 'Focus ring is invisible on the dark header — it needs its own token.', zh: '深色顶栏里焦点框看不见——需要单独的样式变量。' },
+          { en: 'Scroll position resets on every filter change; keep the list anchored.', zh: '每次改筛选条件滚动位置都归零，让列表停在原地。' },
+          { en: 'Two buttons do the same thing here — keep one and label it clearly.', zh: '这两个按钮做的事一样——留一个，把名字写清楚。' },
         ],
         keys: ['前端', '页面', '样式', 'css', 'vue', 'react', '组件', 'ui', '布局', '渲染', '动画', '按钮', 'tailwind', 'html', '浏览器', '交互', '暗色', '主题切换', '小程序', '适配', 'layout', 'component', 'render', 'button', 'animation', 'browser', 'responsive', 'viewport', 'scroll', 'hover', 'modal', 'dropdown'],
       },
@@ -14981,6 +14989,10 @@ const TOPIC_RULES = [
           { en: 'Cherry-pick that commit onto the release branch after CI passes.', zh: 'CI 过了以后，把那个提交 cherry-pick 到发布分支。' },
           { en: 'I force-push my own branches, never the shared ones.', zh: '我只强推自己的分支，从不强推共享分支。' },
           { en: 'The tag points to the wrong commit — retag it before anyone pulls.', zh: '标签指向了错误的提交——趁没人拉取赶紧重打。' },
+          { en: 'The branch is six weeks stale; rebase it or start fresh from main.', zh: '这个分支六周没动了——要么 rebase，要么从 main 重开。' },
+          { en: 'Bisect says the regression came in with the logging change.', zh: '二分定位显示，回归是日志那次改动带进来的。' },
+          { en: 'Keep the diff small — one logical change per pull request.', zh: 'diff 保持小——一个 PR 只做一个逻辑改动。' },
+          { en: 'Stash what you are doing; this hotfix cannot wait for a commit.', zh: '手头的改动先 stash——这个热修等不了。' },
         ],
         keys: ['git', '提交', 'commit', '分支', 'branch', '合并', 'merge', '仓库', 'repo', 'rebase', '推送', 'push', '回滚', 'revert', '版本控制', 'tag'],
       },
@@ -14998,6 +15010,10 @@ const TOPIC_RULES = [
           { en: 'The agent looped on the same tool call until we capped the retries.', zh: '代理在同一个工具调用上打转，直到我们限制了重试次数。' },
           { en: 'Temperature is high, so the same question gives three different answers.', zh: '温度参数太高，同一个问题能问出三个答案。' },
           { en: 'We evaluate on real transcripts, not on the examples we wrote.', zh: '我们用真实对话评测，不用自己写的示例。' },
+          { en: 'The answer is fluent, confident, and wrong — cite or it did not happen.', zh: '回答流畅、自信，但是错的——没有出处就当它没说过。' },
+          { en: 'Longer context helped accuracy but tripled the latency.', zh: '加长上下文提高了准确率，但延迟翻了三倍。' },
+          { en: 'Show the model two good examples instead of describing the format.', zh: '给模型看两个好例子，别只用文字描述格式。' },
+          { en: 'The eval passed, but the eval set leaked into the training data.', zh: '评测通过了，可评测集早就漏进了训练数据。' },
         ],
         keys: ['模型', 'ai', 'prompt', '提示词', 'token', '推理', 'agent', '智能', 'llm', '训练', '插件', 'plugin', 'harness', 'dsh', '会话', 'session', '知识库', '向量', '翻译', '大模型', '智能体', 'rag', '微调'],
       },
@@ -15015,6 +15031,10 @@ const TOPIC_RULES = [
           { en: 'Move the destructive action away from the confirm button.', zh: '把危险操作挪得离确认按钮远一点。' },
           { en: 'The icon reads as upload, not download — swap it.', zh: '这个图标像上传不像下载——换掉。' },
           { en: 'Whitespace is not wasted space; it is where the eye rests.', zh: '留白不是浪费，是给视线休息的地方。' },
+          { en: 'The default state should look calm; save the loud styling for alerts.', zh: '默认状态应该安静，夸张的样式留给告警。' },
+          { en: 'Align to the grid first, then break it only once, on purpose.', zh: '先对齐栅格，再只破例一次，而且是故意的。' },
+          { en: 'Three shades of gray is a palette; eight is a negotiation.', zh: '三种灰是色板，八种灰就是没定下来。' },
+          { en: 'If the hover needs a tooltip to explain it, the icon is wrong.', zh: '悬停还要靠气泡解释，说明这个图标选错了。' },
         ],
         keys: ['设计', '风格', '配色', '图标', '视觉', 'design', 'style', 'theme', 'icon', '插画', '动效', '品牌', 'typography', 'hierarchy', 'spacing', 'contrast', 'palette', 'gradient', 'alignment', 'whitespace', 'illustration'],
       },
@@ -15032,6 +15052,10 @@ const TOPIC_RULES = [
           { en: 'That dependency is on their side, so I will chase it today.', zh: '依赖在他们那边，我今天去催。' },
           { en: 'Quick win first, then we tackle the messy part.', zh: '先拿下快的，再啃麻烦的。' },
           { en: 'I am at capacity — something has to come off my plate.', zh: '我已经满负荷了，得从我盘子里拿走一件事。' },
+          { en: 'I will send the status before the meeting so we can skip the recap.', zh: '会前我把进度发出来，会上就不用复述了。' },
+          { en: 'Better to deliver eighty percent on time than everything late.', zh: '准时交付八成，好过全部拖到最后。' },
+          { en: 'Add me as a reviewer early; late comments cost a re-review.', zh: '早点把我加成评审——看晚了就要重来一遍。' },
+          { en: 'If it will take more than two hours, it deserves a ticket of its own.', zh: '超过两小时的活，就该有自己的工单。' },
         ],
         keys: ['任务', '计划', '日程', 'schedule', '待办', 'todo', '会议', '安排', 'deadline', '项目', '需求', '文档', '报告', '总结', '提醒', '清单', 'review', '评审', '复盘', '汇报', '周报', '排期', '里程碑', '跨部门', '进度', 'release', 'sprint', 'standup', 'retrospective', 'roadmap', 'backlog', 'ticket', 'stakeholder', 'colleague', 'manager', 'deliverable', 'priority', 'meeting', 'team'],
       },
@@ -15049,6 +15073,10 @@ const TOPIC_RULES = [
           { en: 'We are aligned on the goal, just not on the deadline.', zh: '目标一致，只是期限没对上。' },
           { en: 'I will send a one-page summary so both sides read the same thing.', zh: '我发一页纸摘要，确保双方读的是同一份理解。' },
           { en: 'If the pilot works, we scale in the second quarter.', zh: '试点跑通的话，二季度扩大规模。' },
+          { en: 'We can start with a pilot scope and price the rest after the numbers come in.', zh: '可以先按试点范围启动，等数据出来再报余下的价。' },
+          { en: 'Send the questions before the call; the call is for decisions.', zh: '问题提前发过来——电话会议是用来拍板的。' },
+          { en: 'The discount works only if the contract is annual, not monthly.', zh: '这个折扣只在签年约时成立，月付没有。' },
+          { en: 'Let us agree on what done means before arguing about the date.', zh: '先说好什么算完成，再去争日期。' },
         ],
         keys: ['商务', '客户', '谈判', '甲方', '乙方', '投标', '招标', '提案', '售前', '签约', '合作方', '供应商', '销售', 'business', 'client', 'customer', 'negotiation', 'proposal', 'vendor', 'partner', 'pitch', 'deal', 'sales', '采购', '物流', '供应链', '招投标', '客户服务', '市场营销', '运营管理', '需求计划'],
       },
@@ -15066,6 +15094,10 @@ const TOPIC_RULES = [
           { en: 'Let us budget for the worst month, not the average one.', zh: '预算按最差的月份留，不按平均值。' },
           { en: 'The variance is explained by one off-cycle payment.', zh: '差异就是一笔错期付款造成的。' },
           { en: 'Two decimals matter here — round only at the final step.', zh: '这里小数点后两位都有意义，只在最后一步四舍五入。' },
+          { en: 'The number is right, but it lands in the wrong month.', zh: '数字没错，但记错了月份。' },
+          { en: 'Price the risk separately; hiding it in the unit rate helps nobody.', zh: '风险单独定价——藏进单价里对谁都没好处。' },
+          { en: 'One late settlement cascaded into every reconciliation after it.', zh: '一笔结算拖期，后面每一笔对账都跟着乱。' },
+          { en: 'Round for display, never for the books.', zh: '四舍五入只用在展示上，记账永远不抹零。' },
         ],
         keys: ['电力交易', '售电', '现货', '电价', '结算', '财务', '预算', '报价', '发票', '付款', '成本', '收益', '市场化', '结算单', 'finance', 'settlement', 'invoice', 'budget', 'pricing', 'billing', 'payment', 'cost', 'revenue', 'market', 'trading', 'tariff', '绿证', '碳交易', '购电协议', '分时电价', '容量市场', '偏差考核', '结算单', '节点电价'],
       },
@@ -15083,6 +15115,10 @@ const TOPIC_RULES = [
           { en: 'Alarms fired, but nobody owned the response.', zh: '告警响了，但没人负责处置。' },
           { en: 'The new protocol halves the polling interval without extra traffic.', zh: '新协议把轮询间隔砍半，流量并没有增加。' },
           { en: 'Let us trend the readings for a week before replacing hardware.', zh: '换硬件之前，先把读数趋势看一周。' },
+          { en: 'The fault clears on a power cycle, which means we still do not know the cause.', zh: '断电重启就好了——这恰恰说明我们还没找到原因。' },
+          { en: 'Tag each reading with the device firmware version, or trends lie later.', zh: '每条读数都要带固件版本号，不然日后趋势会骗人。' },
+          { en: 'A spare gateway on the shelf is cheaper than a line stopped for a day.', zh: '备件架上多一台网关，比产线停一天便宜得多。' },
+          { en: 'The data gap lines up exactly with the maintenance window — start there.', zh: '数据缺口正好和检修窗口重合——先从那里查。' },
         ],
         keys: ['物联', '工业', '工厂', '车间', '产线', '设备', '采集', '传感器', '网关', '电表', '变电站', '调度', '运维', '检修', '能耗', '立项', '平台升级', '数据采集', '遥测', 'iot', 'scada', 'plc', 'sensor', 'gateway', 'telemetry', 'meter', 'maintenance', 'equipment', 'factory', '光伏', '风电', '储能', '新能源', '日前', '日内', '出清', '偏差', '负荷预测', '虚拟电厂', '需求响应', '中长期', '零售套餐', '并网', '辅助服务', '调频', '削峰'],
       },
@@ -15100,6 +15136,10 @@ const TOPIC_RULES = [
           { en: 'Termination needs thirty days notice, in writing.', zh: '终止需要提前三十天、书面通知。' },
           { en: 'When the two documents disagree, the signed one prevails.', zh: '两份文件打架时，以签字的那份为准。' },
           { en: 'Keep the indemnity mutual, or one side carries all the risk.', zh: '赔偿条款必须对等，否则单边担风险。' },
+          { en: 'The clause reads fine until you imagine the worst counterparty enforcing it.', zh: '这条单看没问题，但想象最差的合作方拿它执行试试。' },
+          { en: 'Put the verbal promise into the amendment, or it never happened.', zh: '口头承诺要写进补充协议，否则等于没说过。' },
+          { en: 'We can live with the liability cap, not with the unlimited indemnity.', zh: '责任上限我们能接受，无限赔偿不行。' },
+          { en: 'Ask legal to review the template before it goes to the client.', zh: '模板发给客户之前，先过一遍法务。' },
         ],
         keys: ['合同', '法务', '条款', '协议', '法律', '合规', '违约', '知识产权', '验收标准', 'contract', 'clause', 'agreement', 'legal', 'compliance', 'liability', 'breach', 'regulation', 'terms'],
       },
@@ -15117,6 +15157,10 @@ const TOPIC_RULES = [
           { en: 'Two weeks into the medication, the side effects have faded.', zh: '用药两周了，副作用已经减轻。' },
           { en: 'I am easing back into training at half the usual distance.', zh: '我在慢慢恢复训练，先跑平时一半的距离。' },
           { en: 'The check-up came back clean, so we just keep an eye on it.', zh: '体检指标正常，先观察就行。' },
+          { en: 'It is not the distance that bothers my knee, it is the stairs.', zh: '膝盖的问题不在距离，而在爬楼梯。' },
+          { en: 'I sleep better when the room is cool, even in winter.', zh: '房间凉一点我睡得更好，冬天也是。' },
+          { en: 'The physio gave me two exercises and banned the third one.', zh: '理疗师给了两个动作，禁了第三个。' },
+          { en: 'Same prescription, new brand — tell me if anything feels different.', zh: '处方一样但换了牌子——有任何不一样的感觉都要说。' },
         ],
         keys: ['健康', '医生', '医院', '体检', '症状', '药品', '治疗', '睡眠', '运动', '健身', '饮食', 'health', 'doctor', 'hospital', 'symptom', 'medicine', 'treatment', 'sleep', 'exercise', 'fitness', 'diet'],
       },
@@ -15134,6 +15178,10 @@ const TOPIC_RULES = [
           { en: 'Could I move the booking to next Friday at the same fare?', zh: '能按原价改签到下周五吗？' },
           { en: 'The airport metro beats a taxi at this hour.', zh: '这个时间从机场坐地铁比打车快。' },
           { en: 'Keep the receipt — the hotel deposit refunds at check-out.', zh: '收据留好——酒店押金退房时退。' },
+          { en: 'Book the direct flight; the saving is not worth a five-hour layover.', zh: '订直飞——省的那点钱不值五小时转机。' },
+          { en: 'Check the visa rules for each stop, not just the destination.', zh: '签证规定要看每一站，不只是目的地。' },
+          { en: 'Screenshot the booking confirmation; airport Wi-Fi cannot be trusted.', zh: '订票确认页先截图——机场的 Wi-Fi 靠不住。' },
+          { en: 'We packed for summer and arrived to a cold snap.', zh: '我们按夏天收拾的行李，落地赶上寒潮。' },
         ],
         keys: ['旅行', '出行', '出差', '航班', '酒店', '签证', '行程', '护照', '攻略', 'travel', 'flight', 'hotel', 'visa', 'trip', 'itinerary', 'passport', 'airport', 'tour'],
       },
@@ -15151,6 +15199,10 @@ const TOPIC_RULES = [
           { en: 'Could you listen to my pronunciation and mark what sounds off?', zh: '能帮我听听发音，标出哪里不对吗？' },
           { en: 'I keep notes of the phrases I wish I had said.', zh: '我把当时想不起来该怎么说的句子都记下来了。' },
           { en: 'Shadowing the recording helped more than reading the transcript.', zh: '跟读录音比看文稿管用得多。' },
+          { en: 'Learn the word in a sentence, or you will recognise it and never use it.', zh: '单词要放在句子里学，不然只会认不会用。' },
+          { en: 'Test yourself before you feel ready; the struggle is the memory.', zh: '没觉得准备好了就先自测——费劲的部分才记得住。' },
+          { en: 'Keep the mistakes notebook; it beats re-reading the textbook.', zh: '错题本比重读教材管用。' },
+          { en: 'Set a smaller daily target you never miss, then raise it slowly.', zh: '定一个绝不会断的每日小目标，再慢慢加量。' },
         ],
         keys: ['学习', '英语', '单词', '课程', '考试', '培训', '论文', '雅思', '托福', '教育', '背单词', 'study', 'learn', 'exam', 'course', 'lesson', 'paper', 'thesis', 'ielts', 'toefl', 'vocabulary', 'school'],
       },
@@ -15168,6 +15220,10 @@ const TOPIC_RULES = [
           { en: 'I have been meaning to fix that drawer for a month.', zh: '那个抽屉我想修一个月了，一直没动手。' },
           { en: 'Let us grab coffee once the rush dies down.', zh: '等高峰过了我们去喝杯咖啡。' },
           { en: 'The concert sold out in minutes, so we watched the stream.', zh: '演唱会几分钟就售罄了，我们只好看的直播。' },
+          { en: 'We ordered too much again, so lunch is leftovers tomorrow.', zh: '又点多了，明天中午吃剩菜。' },
+          { en: 'The elevator was broken, so we got our stairs in for the day.', zh: '电梯坏了，今天的爬楼梯任务就此完成。' },
+          { en: 'Do the dishes now and future-you will be grateful.', zh: '碗现在就洗，你会感谢现在的自己。' },
+          { en: 'It is one of those weeks — everything happens at the same time.', zh: '又是那种什么都挤在一起的一周。' },
         ],
         // v1.6.0: ASCII 键必须 >= 4 字符——detectTopics 用的是 indexOf 子串匹配，
         // 'tea' 会命中 team/teacher/steady，'cat' 会命中 category/catch，所以短的英文键一律不放。
@@ -15188,6 +15244,10 @@ const TOPIC_RULES = [
         { en: 'That is a fair point — let me reconsider.', zh: '有道理，我重新想想。' },
         { en: 'Could you boil that down to one sentence for the summary?', zh: '你能把它概括成一句话吗？' },
         { en: 'I will double-check and get back to you by tomorrow.', zh: '我再核对一下，明天之前答复你。' },
+        { en: 'Here is where I am unsure: the timing, not the approach.', zh: '我拿不准的是时机，不是做法。' },
+        { en: 'Let me put that another way — tell me if this lands closer.', zh: '我换个说法——你看这样说是不是更贴切。' },
+        { en: 'Two things at once is how details get dropped; one at a time.', zh: '两件事一起做最容易漏细节——一件一件来。' },
+        { en: 'Good catch — I would have missed that entirely.', zh: '这个提醒到位——我自己完全会漏掉。' },
       ],
     };
 
@@ -15441,6 +15501,16 @@ const TOPIC_RULES = [
       'stat.heatNone': '还没有痕迹：标一个词，这里就会亮一格。',
       'stat.dueNote': '间隔复习：模糊/生词 12 小时后到期，认识 3 天、熟悉 21 天；到期的词优先进闪卡条和测验。',
       'quiz.dueNote': '今天有 {n} 个词到了复习时间，这一轮会优先抽到它们。',
+      'quiz.mode': '测验模式',
+      'quiz.modeMix': '混合练习',
+      'quiz.modeBook': '单词测验',
+      'quiz.modeBookNote': '从词库标注「模糊 / 生词」的 {n} 个词里随机抽至多 20 个测试。整轮每题首次作答即答对，即可在结算页确认把它们升级为「认识」。',
+      'quiz.bookEmpty': '词库里还没有标注「模糊 / 生词」的词——先在单词条或单词本里标几个。',
+      'quiz.bookPerfect': '全部一次通过！',
+      'quiz.bookPerfectNote': '每题首次作答即答对才算一次通过；出现「接近」重试或任何一题答错则不触发升级。',
+      'quiz.bookPromote': '确认升级 · {n} 词 →「认识」',
+      'quiz.bookKeep': '先不升级',
+      'quiz.bookPromoted': '已把 {n} 个词标为「认识」。',
       'quiz.hotkeys': '快捷键：选择题按 1–4 直接作答；拼写/听写 Alt+1 音标 · Alt+2 字母骨架 · Alt+3 例句 · Alt+4 释义 · Alt+R 再听一次；Enter 提交 / 下一题。',
       'quiz.hotkeyChoice': '按 {n} 键选择',
       'stat.less': '少',
@@ -15448,6 +15518,7 @@ const TOPIC_RULES = [
       'stat.heatTip': '刷了 {n} 个词',
       'stat.heatTipZero': '当天没刷',
       'stat.heatTotal': '近 16 周共刷 {n} 词',
+      'stat.heatScale': '色阶按你自己的刷词量自动分档（约 {a} / {b} / {c} 词四档分界）',
       'tab.viewFav': '收藏',
       'fav.words': '收藏的单词',
       'fav.lines': '收藏的句子',
@@ -15589,6 +15660,16 @@ const TOPIC_RULES = [
       'stat.heatNone': 'No marks yet — state a word and a cell lights up.',
       'stat.dueNote': 'Spaced review: fuzzy/new words come due after 12 hours, known after 3 days, mastered after 21; due words jump the queue in the strip and the quiz.',
       'quiz.dueNote': '{n} words are due for review today — this round picks them first.',
+      'quiz.mode': 'Mode',
+      'quiz.modeMix': 'Mixed practice',
+      'quiz.modeBook': 'Word exam',
+      'quiz.modeBookNote': 'Draw up to 20 words at random from the {n} marked fuzzy/new. Answer every question right on the first try, then confirm on the summary to promote them.',
+      'quiz.bookEmpty': 'No fuzzy/new words in the book yet — mark a few on the strip or in the word book first.',
+      'quiz.bookPerfect': 'Perfect run — every question right!',
+      'quiz.bookPerfectNote': 'First-answer-correct on every question; a "close" retry or any miss blocks the promotion.',
+      'quiz.bookPromote': 'Confirm: {n} words → known',
+      'quiz.bookKeep': 'Not now',
+      'quiz.bookPromoted': '{n} words are now marked known.',
       'quiz.hotkeys': 'Hotkeys: choice — press 1–4 to answer; spelling/dictation — Alt+1 IPA · Alt+2 letter mask · Alt+3 example · Alt+4 meaning · Alt+R replay; Enter submits / advances.',
       'quiz.hotkeyChoice': 'Press {n} to choose',
       'stat.less': 'Less',
@@ -15596,6 +15677,7 @@ const TOPIC_RULES = [
       'stat.heatTip': '{n} words that day',
       'stat.heatTipZero': 'nothing that day',
       'stat.heatTotal': '{n} words in the last 16 weeks',
+      'stat.heatScale': 'Tiers scale to your own pace — around {a} / {b} / {c} words per level',
       'tab.viewFav': 'Saved',
       'fav.words': 'Saved words',
       'fav.lines': 'Saved sentences',
@@ -16765,6 +16847,13 @@ const TOPIC_RULES = [
             typeof openBrief === 'function' ? h('button', {
               type: 'button', className: 'elz-btn', onClick: openBrief, title: t('dock.openBrief'), 'aria-label': t('dock.openBrief'),
             }, '»') : null,
+            // v1.7.1 收藏: 收藏星挪到最右端（√○≈? 状态按钮保持在熟位不被挤动）；只收藏，不推进轮播
+            h('button', {
+              type: 'button', className: 'elz-btn elz-fav-btn' + (s.fav && s.fav[entry.w] ? ' elz-fav-on' : ''),
+              onClick: () => { setFavWord(entry.w, !(s.fav && s.fav[entry.w])); },
+              title: t('fav.' + (s.fav && s.fav[entry.w] ? 'remove' : 'add')) + ' · ' + entry.w,
+              'aria-label': t('fav.' + (s.fav && s.fav[entry.w] ? 'remove' : 'add')) + ' · ' + entry.w,
+            }, s.fav && s.fav[entry.w] ? '★' : '☆'),
           ),
         ));
     }
@@ -17066,7 +17155,9 @@ const TOPIC_RULES = [
       const seenWord = new Set();
       for (const topic of topics) {
         const list = Array.isArray(topic.patterns) ? topic.patterns : [];
-        for (const pattern of list) {
+        // v1.7.1: 先洗再取——以前按固定顺序只取池子头部，挖空题来来回回就是前几句
+        const shuffled = shuffle(list.slice(), Math.random);
+        for (const pattern of shuffled) {
           if (out.length >= limit) return out;
           const en = String(pattern.en || '');
           const tokens = en.match(/[A-Za-z][A-Za-z'-]{3,}/g) || [];
@@ -17165,9 +17256,29 @@ const TOPIC_RULES = [
       }
       return items;
     }
+    // v1.7.1 单词测验: 对词库里标「模糊/生词」的全部词条全面测试（打乱顺序，选择/拼写/听写混合）。
+    // 每题带 exam 标记：结算页据此判定「整轮一次通过」，经用户确认后整批升级「认识」。
+    function buildBookExamItems(known) {
+      const book = [];
+      for (const entry of WORDS) {
+        const v = known && known[entry.w];
+        if (v === 'fuzzy' || v === 'new') book.push(entry);
+      }
+      shuffle(book, Math.random);
+      // v1.7.1 feedback: 一次测全部太长——每轮随机抽至多 20 个；升级过的词离开模糊/生词池，多轮自然测完
+      const picked = book.slice(0, 20);
+      const dictOk = speechAvailable();
+      return picked.map((entry) => {
+        let mode = Math.random() < 0.3 ? 'choice' : 'spell';
+        if (mode === 'spell' && dictOk && Math.random() < 0.22) mode = 'dictation';
+        return { entry, review: false, mode, exam: true };
+      });
+    }
     function QuizView({ s, t, title, convText, sessionId }) {
       const settings = s.settings || DEFAULT_SETTINGS;
       const [count, setCount] = React.useState(10);
+      // v1.7.1: mix=混合练习（原测验）；book=单词测验（模糊+生词全量测试，一次通过可确认升级）
+      const [mode, setMode] = React.useState('mix');
       const [items, setItems] = React.useState(null);
       const [idx, setIdx] = React.useState(0);
       const [done, setDone] = React.useState(false);
@@ -17178,6 +17289,9 @@ const TOPIC_RULES = [
       const [closeTried, setCloseTried] = React.useState(false);
       const [choicePick, setChoicePick] = React.useState(null);
       const [added, setAdded] = React.useState(false);
+      // v1.7.1 单词测验: 完美通过后的「确认升级」交互状态
+      const [promoted, setPromoted] = React.useState(null);
+      const [promoteClosed, setPromoteClosed] = React.useState(false);
       const favCount = React.useMemo(() => WORDS.filter((entry) => {
         const v = s.known && s.known[entry.w];
         return v === 'new' || v === 'fuzzy';
@@ -17208,8 +17322,9 @@ const TOPIC_RULES = [
           if (!judged) return;
           event.preventDefault();
           const ok = isSpell ? verdict.kind === 'ok' : choicePick.picked === it.entry.w;
-          const nextLog = log.concat([{ w: it.entry.w, zh: it.entry.zh, en: it.mode === 'build' ? it.entry.en : '', ok }]);
-          if (ok && settings.quizAutoPromote === true) {
+          const retried = isSpell ? !!(verdict && verdict.retried) : false;
+          const nextLog = log.concat([{ w: it.entry.w, zh: it.entry.zh, en: it.mode === 'build' ? it.entry.en : '', ok, retried }]);
+          if (ok && !it.exam && settings.quizAutoPromote === true) {
             const v = stateIn(storeState.known, it.entry.w);
             if (v === 'new' || v === 'fuzzy') markWord(it.entry.w, 'known');
           }
@@ -17251,43 +17366,96 @@ const TOPIC_RULES = [
         return () => { window.removeEventListener('keydown', onKey); };
       }, [items, idx, done, choicePick, choiceOpts]);
       // v1.6.0: dictation questions speak themselves once per question
+      // v1.7.1: 听写题默认亮出音标——很多场景不方便公放（没戴耳机），有音标就能「看音拼词」
       React.useEffect(() => {
         if (!items || done) return;
         const it = items[idx];
         if (!it || it.mode !== 'dictation') return;
+        if (it.entry.ipa || ipaOf(it.entry.w)) setHint((v) => (v.ipa ? v : { ...v, ipa: true }));
         speak(it.entry.w);
       }, [items, idx, done]);
       if (items === null) {
         const empty = favCount + topicCount === 0;
         return h('section', { className: 'elz-root elz-page elz-quiz' }, h(Styles),
-          h('span', { className: 'elz-h' }, t('quiz.count')),
+          h('span', { className: 'elz-h' }, t('quiz.mode')),
           h('div', { className: 'elz-seg', role: 'group' },
-            [5, 10, 20].map((n) => h('button', {
-              key: n, type: 'button', 'aria-pressed': count === n ? 'true' : 'false',
-              className: 'elz-seg-btn' + (count === n ? ' elz-seg-on' : ''),
-              onClick: () => { setCount(n); },
-            }, String(n))),
+            h('button', {
+              type: 'button', 'aria-pressed': mode === 'mix' ? 'true' : 'false',
+              className: 'elz-seg-btn' + (mode === 'mix' ? ' elz-seg-on' : ''),
+              onClick: () => { setMode('mix'); },
+            }, t('quiz.modeMix')),
+            h('button', {
+              type: 'button', 'aria-pressed': mode === 'book' ? 'true' : 'false',
+              className: 'elz-seg-btn' + (mode === 'book' ? ' elz-seg-on' : ''),
+              onClick: () => { setMode('book'); },
+            }, t('quiz.modeBook') + (favCount > 0 ? ' · ' + favCount : '')),
           ),
-          h('span', { className: 'elz-note' }, t('quiz.pool').replace('{n}', String(favCount)).replace('{m}', String(topicCount))),
-          knownCount > 0 ? h('span', { className: 'elz-note' }, t('quiz.reviewNote').replace('{n}', String(reviewPlanned))) : null,
-          dueCount > 0 ? h('span', { className: 'elz-note' }, t('quiz.dueNote').replace('{n}', String(dueCount))) : null,
+          mode === 'book'
+            ? (favCount === 0
+              ? h('span', { className: 'elz-note' }, t('quiz.bookEmpty'))
+              : h('span', { className: 'elz-note' }, t('quiz.modeBookNote').replace('{n}', String(favCount))))
+            : h(React.Fragment, null,
+                h('span', { className: 'elz-h' }, t('quiz.count')),
+                h('div', { className: 'elz-seg', role: 'group' },
+                  [5, 10, 20].map((n) => h('button', {
+                    key: n, type: 'button', 'aria-pressed': count === n ? 'true' : 'false',
+                    className: 'elz-seg-btn' + (count === n ? ' elz-seg-on' : ''),
+                    onClick: () => { setCount(n); },
+                  }, String(n))),
+                ),
+                h('span', { className: 'elz-note' }, t('quiz.pool').replace('{n}', String(favCount)).replace('{m}', String(topicCount))),
+                knownCount > 0 ? h('span', { className: 'elz-note' }, t('quiz.reviewNote').replace('{n}', String(reviewPlanned))) : null,
+                dueCount > 0 ? h('span', { className: 'elz-note' }, t('quiz.dueNote').replace('{n}', String(dueCount))) : null,
+                empty ? h('p', { className: 'elz-empty' }, t('quiz.empty')) : null,
+              ),
           h('span', { className: 'elz-note' }, t('quiz.hotkeys')),
-          empty ? h('p', { className: 'elz-empty' }, t('quiz.empty')) : null,
-          h('button', { type: 'button', className: 'elz-btn elz-btn-primary', disabled: empty,
+          h('button', { type: 'button', className: 'elz-btn elz-btn-primary',
+            disabled: mode === 'book' ? favCount === 0 : empty,
             onClick: () => {
-              setItems(buildQuizItems({ known: s.known, at: s.at, settings, title, convText, sessionId, count }));
+              setItems(mode === 'book'
+                ? buildBookExamItems(s.known)
+                : buildQuizItems({ known: s.known, at: s.at, settings, title, convText, sessionId, count }));
               setIdx(0); setDone(false); setLog([]); setInput('');
               setHint({ ipa: false, mask: false, ex: false, zh: false }); setVerdict(null); setCloseTried(false); setChoicePick(null); setAdded(false);
-            } }, t('quiz.start')),
+              setPromoted(null); setPromoteClosed(false);
+            } }, mode === 'book' ? t('quiz.modeBook') : t('quiz.start')),
         );
       }
       if (done) {
         const right = log.filter((row) => row.ok).length;
         const wrongRows = log.filter((row) => !row.ok);
+        // v1.7.1 单词测验: exam 轮 + 每题首次作答即对 + 整轮零失误 → 解锁「确认升级为认识」
+        const perfect = items.length > 0
+          && log.length === items.length
+          && log.every((row) => row.ok)
+          && log.every((row) => !row.retried)
+          && items.every((it) => it.exam);
+        const candidates = perfect && promoted === null && !promoteClosed
+          ? items.map((it) => it.entry).filter((entry) => {
+              const v = stateIn(storeState.known, entry.w);
+              return v === 'new' || v === 'fuzzy';
+            })
+          : [];
         return h('section', { className: 'elz-root elz-page elz-quiz' }, h(Styles),
-          h('span', { className: 'elz-quiz-prompt' }, t('quiz.done')),
+          h('span', { className: 'elz-quiz-prompt' }, perfect ? t('quiz.bookPerfect') : t('quiz.done')),
           h('div', { className: 'elz-quiz-score' }, t('quiz.score') + ' · ' + right + '/' + log.length),
-          wrongRows.length === 0 ? h('p', { className: 'elz-note' }, t('quiz.correct')) : h('div', { className: 'elz-cards' },
+          perfect ? h('div', { className: 'elz-quiz-wrong' },
+            h('span', { className: 'elz-note' }, t('quiz.bookPerfectNote')),
+            promoted !== null ? h('span', { className: 'elz-quiz-ok' }, t('quiz.bookPromoted').replace('{n}', String(promoted))) : null,
+            promoted === null && !promoteClosed && candidates.length > 0 ? h('div', { className: 'elz-quiz-actions' },
+              h('button', { type: 'button', className: 'elz-btn elz-btn-primary',
+                onClick: () => {
+                  let n = 0;
+                  for (const it of items) {
+                    const v = stateIn(storeState.known, it.entry.w);
+                    if (v === 'new' || v === 'fuzzy') { markWord(it.entry.w, 'known'); n += 1; }
+                  }
+                  setPromoted(n);
+                },
+              }, t('quiz.bookPromote').replace('{n}', String(candidates.length))),
+              h('button', { type: 'button', className: 'elz-btn', onClick: () => { setPromoteClosed(true); } }, t('quiz.bookKeep')),
+            ) : null,
+          ) : wrongRows.length === 0 ? h('p', { className: 'elz-note' }, t('quiz.correct')) : h('div', { className: 'elz-cards' },
             wrongRows.map((row) => h('div', { className: 'elz-card elz-quiz-wrong', key: row.w },
               h('div', { className: 'elz-word' }, row.w),
               h('span', { className: 'elz-card-zh' }, row.zh),
@@ -17323,6 +17491,7 @@ const TOPIC_RULES = [
               setIdx(0); setDone(false); setLog([]); setInput('');
               setHint({ ipa: false, mask: false, ex: false, zh: false });
               setVerdict(null); setCloseTried(false); setChoicePick(null); setAdded(false);
+              setPromoted(null); setPromoteClosed(false);
             },
           }, t('quiz.drillWrong')) : null,
           h('div', { className: 'elz-quiz-actions' },
@@ -17335,9 +17504,11 @@ const TOPIC_RULES = [
       const entry = item.entry;
       const isBuild = item.mode === 'build';
       const isDictation = item.mode === 'dictation';
+      // v1.7.1 单词测验: 日志记 retried（「接近」重试后才对）；exam 轮关闭逐题自动升级，升级只走结算页的最终确认
       const advance = (ok) => {
-        const nextLog = log.concat([{ w: entry.w, zh: entry.zh, en: isBuild ? entry.en : '', ok }]);
-        if (ok && settings.quizAutoPromote === true) {
+        const retried = !!(verdict && verdict.retried);
+        const nextLog = log.concat([{ w: entry.w, zh: entry.zh, en: isBuild ? entry.en : '', ok, retried }]);
+        if (ok && !item.exam && settings.quizAutoPromote === true) {
           const v = stateIn(storeState.known, entry.w);
           if (v === 'new' || v === 'fuzzy') markWord(entry.w, 'known');
         }
@@ -17349,7 +17520,7 @@ const TOPIC_RULES = [
       const submitSpell = () => {
         if (verdict && (verdict.kind === 'ok' || verdict.kind === 'bad')) return;
         const kind = answerMatch(input, entry);
-        if (kind === 'exact') setVerdict({ kind: 'ok' });
+        if (kind === 'exact') setVerdict({ kind: 'ok', retried: closeTried });
         else if (kind === 'close' && !closeTried) { setCloseTried(true); setVerdict({ kind: 'close' }); }
         else setVerdict({ kind: 'bad' });
       };
@@ -17364,6 +17535,14 @@ const TOPIC_RULES = [
         h('div', { style: { display: 'flex', alignItems: 'center' } },
           h('span', { className: 'elz-note' }, (idx + 1) + ' / ' + items.length),
           item.review ? h('span', { className: 'elz-quiz-review' }, t('quiz.review')) : null,
+          // v1.7.1 收藏: 答题中途就能收藏当前词；title 不带词面，听写/选择题不会被悬停剧透
+          h('span', { style: { flex: 1 } }),
+          h('button', {
+            type: 'button', className: 'elz-speak elz-fav-btn' + (s.fav && s.fav[entry.w] ? ' elz-fav-on' : ''),
+            title: t('fav.' + (s.fav && s.fav[entry.w] ? 'remove' : 'add')),
+            'aria-label': t('fav.' + (s.fav && s.fav[entry.w] ? 'remove' : 'add')) + ' · ' + (idx + 1),
+            onClick: () => { setFavWord(entry.w, !(s.fav && s.fav[entry.w])); },
+          }, s.fav && s.fav[entry.w] ? '★' : '☆'),
         ),
         h('span', { className: 'elz-quiz-prompt' },
           isBuild ? t('quiz.buildPrompt') : isDictation ? t('quiz.dictPrompt') : spell ? t('quiz.spellPrompt') : t('quiz.choicePrompt')),
@@ -17478,11 +17657,29 @@ const TOPIC_RULES = [
       }
       return cells;
     }
-    function heatLevel(n) {
-      if (n <= 0) return 0;
-      if (n <= 2) return 1;
-      if (n <= 5) return 2;
-      if (n <= 9) return 3;
+    // v1.7.1 热力图梯度自适应：固定阈值（2/5/9）对一天刷几十词的人毫无区分度——天天满格深绿，
+    // 「梯度」名存实亡。改成 GitHub 贡献图的思路：按用户自己「有记录日」的词量取四分位数
+    // （P25/P50/P75）动态定档，色深表示「相对你自己平常量」的多少，而不是绝对词数。
+    function heatThresholds(log) {
+      const counts = [];
+      for (const key of Object.keys(log || {})) {
+        const n = dayCount(log, key);
+        if (n > 0) counts.push(n);
+      }
+      if (counts.length === 0) return [1, 2, 3];
+      counts.sort((a, b) => a - b);
+      const at = (p) => counts[Math.min(counts.length - 1, Math.round(p * (counts.length - 1)))];
+      const t1 = Math.max(1, at(0.25));
+      const t2 = Math.max(t1 + 1, at(0.5));
+      const t3 = Math.max(t2 + 1, at(0.75));
+      return [t1, t2, t3];
+    }
+    function heatLevel(n, th) {
+      const t = th || [1, 2, 3];
+      if (!n || n <= 0) return 0;
+      if (n <= t[0]) return 1;
+      if (n <= t[1]) return 2;
+      if (n <= t[2]) return 3;
       return 4;
     }
     function StatsView({ s, t }) {
@@ -17500,6 +17697,7 @@ const TOPIC_RULES = [
       const marked = dist.mastered + dist.known + dist.fuzzy + dist.new;
       const distMax = Math.max(dist.mastered, dist.known, dist.fuzzy, dist.new, 1);
       const cells = React.useMemo(() => heatmapCells(s.log, HEAT_WEEKS), [s.log]);
+      const heatTh = React.useMemo(() => heatThresholds(s.log), [s.log]);
       const heatEmpty = cells.every((cell) => cell === null || cell.n === 0);
       const [heatHover, setHeatHover] = React.useState(null);
       const heatTotal = cells.reduce((sum, cell) => sum + (cell ? cell.n : 0), 0);
@@ -17554,7 +17752,7 @@ const TOPIC_RULES = [
                 cells.map((cell, i) => cell === null
                   ? h('div', { className: 'elz-ls-cell elz-ls-future', key: 'f' + i })
                   : h('div', {
-                      className: 'elz-ls-cell elz-ls-h' + heatLevel(cell.n),
+                      className: 'elz-ls-cell elz-ls-h' + heatLevel(cell.n, heatTh),
                       key: cell.key,
                       title: cell.key + ' · ' + cell.n,
                       onMouseEnter: () => setHeatHover(cell),
@@ -17570,6 +17768,8 @@ const TOPIC_RULES = [
             heatHover
               ? heatHover.key + ' · ' + (heatHover.n > 0 ? t('stat.heatTip').replace('{n}', String(heatHover.n)) : t('stat.heatTipZero'))
               : t('stat.heatTotal').replace('{n}', String(heatTotal))),
+          h('span', { className: 'elz-note' }, t('stat.heatScale')
+            .replace('{a}', String(heatTh[0])).replace('{b}', String(heatTh[1])).replace('{c}', String(heatTh[2]))),
         ),
         h('span', { className: 'elz-note' }, t('stat.dueNote')),
       );
@@ -17662,7 +17862,8 @@ const TOPIC_RULES = [
           seenW.add(entry.w);
           pool.push({ en, zh, w: entry.w });
         }
-        const seedSrc = title || 'general';
+        // v1.7.1: 种子加上日期——同一会话每天换一批例句，不再是「一个会话永远这 60 条」
+        const seedSrc = (title || 'general') + '@' + dayKey(new Date());
         let seed = 0;
         for (let i = 0; i < seedSrc.length; i++) seed = (seed * 31 + seedSrc.charCodeAt(i)) >>> 0;
         shuffle(pool, mulberry32(seed));
@@ -17671,15 +17872,22 @@ const TOPIC_RULES = [
       const combinedRows = React.useMemo(() => {
         const out = [];
         const seen = new Set();
+        const pats = [];
         for (const topic of briefTopics) {
           const list = Array.isArray(topic.patterns) ? topic.patterns : [];
           for (const item of list) {
             const sig = String(item.en || '');
             if (!sig || seen.has(sig)) continue;
             seen.add(sig);
-            out.push({ en: sig, zh: String(item.zh || ''), w: '', kind: 'pat' });
+            pats.push({ en: sig, zh: String(item.zh || ''), w: '', kind: 'pat' });
           }
         }
+        // v1.7.1: 手作句式也按天洗牌——以前永远池头 4 条打头阵，每次打开都是同一屏
+        const daySrc = (title || 'general') + '@patterns@' + dayKey(new Date());
+        let daySeed = 0;
+        for (let i = 0; i < daySrc.length; i++) daySeed = (daySeed * 31 + daySrc.charCodeAt(i)) >>> 0;
+        shuffle(pats, mulberry32(daySeed));
+        for (const row of pats) out.push(row);
         for (const ex of exampleRows) {
           if (seen.has(ex.en)) continue;
           seen.add(ex.en);
@@ -17843,7 +18051,7 @@ const TOPIC_RULES = [
           ),
           briefFold ? null : (patternRows.length > 0 ? h('div', { className: 'elz-patterns' },
             h('span', { className: 'elz-h' }, t('tab.briefPatterns')),
-            patternRows.map((row) => h('div', { className: 'elz-pattern', key: row.key },
+            patternRows.map((row) => h('div', { className: 'elz-pattern', key: row.en },
               h('div', { style: { display: 'flex', alignItems: 'flex-start', gap: 6 } },
                 h('span', { className: 'elz-pattern-en' }, row.en),
                 h(SpeakButton, { text: row.en, t }),
@@ -17864,7 +18072,7 @@ const TOPIC_RULES = [
             }, '↻ ' + t('tab.briefPatternsMore')),
           ),
           h('div', { className: 'elz-patterns' },
-            patternRows.map((row) => h('div', { className: 'elz-pattern', key: row.key },
+            patternRows.map((row) => h('div', { className: 'elz-pattern', key: row.en },
               h('div', { style: { display: 'flex', alignItems: 'flex-start', gap: 6 } },
                 h('span', { className: 'elz-pattern-en' }, row.en),
                 h(SpeakButton, { text: row.en, t }),
